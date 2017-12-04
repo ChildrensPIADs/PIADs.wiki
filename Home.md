@@ -21,11 +21,13 @@ Question Screens - Structs for the quiz questions and classes for the responses 
 
 
 About Screen - Struct for the information
-1. Var aboutText: String
+1. Var aboutText: String: ""
 
 Score Page - Class so it can reference the point values attained from the quiz questions.
 
 Usernames - Arrays/ dictionary and structs so they can be listed and have stored data.
+
+var userName = ["","","",...]
 
 
 
