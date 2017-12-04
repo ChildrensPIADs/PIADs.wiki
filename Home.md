@@ -19,11 +19,12 @@ Structs/Classes
 
 Question Screens - Structs for the quiz questions and classes for the responses to store the points for the questions and their responses.
 
-About Screen - Struct for the information
 
+About Screen - Struct for the information
+—- Var aboutText: String
 Score Page - Class so it can reference the point values attained from the quiz questions.
 
-Usernames - Arrays and structs so they can be listed and have stored data.
+Usernames - Arrays/ dictionary and structs so they can be listed and have stored data.
 
 
 
