@@ -29,6 +29,14 @@ Usernames - Arrays/ dictionary and structs so they can be listed and have stored
 
 var userName = ["","","",...]
 
+Responses - Class so points can change the score
+
+1. Class Score {
+var partOne: 0
+Var partTwo: 0
+}
+
+This is so we can have a value that can adapt to the ever-changing score.
 
 
 
